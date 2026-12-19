@@ -1,7 +1,7 @@
-const cacheName='jlv-musubi-071-01',base=new URL(self.registration.scope),index=new URL('index.html',base)
+const cacheName='jlv-musubi-072-01',base=new URL(self.registration.scope),index=new URL('index.html',base)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const res=await fetch(index,{cache:'no-store'})
- if(!res.ok||!(await res.clone().text()).includes('V0.7.1 Build 01'))throw Error('Versión incompleta')
+ if(!res.ok||!(await res.clone().text()).includes('V0.7.2 Build 01'))throw Error('Versión incompleta')
  await (await caches.open(cacheName)).put(index,res)
  await self.skipWaiting()
 })()))
