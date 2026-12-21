@@ -32,8 +32,8 @@ Actualización candidata preparada el 21-12-2026 sobre `MUSUBI_V8_ACT_02`.
 - Las tres tareas existentes permanecen presentes; `Media` fue normalizada a `Normal`.
 - No aparecieron avisos de seguridad nuevos en Supabase.
 
-## Pendiente para aprobación de JL
+## Validación posterior a la publicación
 
 - Prueba autenticada y física en notebook, tablet y celular.
 - Confirmar diseño, facilidad de uso y funcionamiento real de adjuntos.
-- Aprobar la fusión de la rama candidata hacia `main`.
+- Confirmar aceptación funcional o registrar ajustes en una nueva rama.
